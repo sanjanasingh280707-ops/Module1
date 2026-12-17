@@ -26,7 +26,8 @@ else:
 
 ## Output
 
-![Question-5 Output](screenshots/Question-5-output.png)
+<img width="588" height="178" alt="image" src="https://github.com/user-attachments/assets/55fb4d9c-f47d-4616-8828-dab9f5e02730" />
+
 
 ## Result
 
